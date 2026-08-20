@@ -1,2 +1,0 @@
-# LOGICAL-OPERATORS-JAVA
-Divisibility Checker in Java  This project implements a divisibility checker that analyzes an integer entered by the user and determines:  Whether the number is divisible by both 2 and 3. Whether the number is divisible by either 2 or 3. Whether the number is divisible by 2 or 3, but not both.  The program uses the modulus operator (%) to test divisibility and logical operators to combine conditions.  Concepts Used User input with Scanner Variables and data types Modulus operator (%) Boolean expressions Logical operators (&&, ||, ^) Output statements
