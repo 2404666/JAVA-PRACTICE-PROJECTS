@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Statement{
+public class C_Statement{
     public static void main(String[]args){
       Scanner input=new Scanner(System.in);
       System.out.print("Please enter your age:");
