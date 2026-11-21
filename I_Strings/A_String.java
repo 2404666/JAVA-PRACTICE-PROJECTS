@@ -11,7 +11,7 @@ public class A_String{
         // Using length() in String:the naumber of characters that are in the text.
         System.out.print(fullname.length());
         //using charat() in String
-       System.out.println(fullname.charat(2));
+       System.out.println(fullname.charAt(2));
        // Using equals() in String
        System.out.println(firstname.equals(middlename));
        // Using touppercase()
@@ -32,6 +32,8 @@ public class A_String{
      for(int i=0;i<names.length;i++){
         System.out.println(names[i]);
      }
+    // endsWith() in String;
+
 
 
 

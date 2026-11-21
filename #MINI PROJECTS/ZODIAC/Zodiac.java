@@ -3,7 +3,6 @@ import java.util.Scanner;
     public static void main(String[] args){
         Scanner input= new Scanner(System.in);
         System.out.print("Enter a year: ");
-        
         int year = input.nextInt();
         int zodiac = year % 12;
 
